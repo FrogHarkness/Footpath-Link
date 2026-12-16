@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Footpath Link</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<!--REPORT-->
+<main>
+  <header class="row split">
+    <div class="row">
+      <svg viewBox="0 0 40 40" width="36" aria-hidden="true">
+        <rect x="0" y="0" width="40" height="40" rx="12" fill="#123d37"/>
+        <g transform="rotate(-33 20 20)" stroke="#bcfb80" fill="none" stroke-width="3">
+          <rect x="6.5" y="12" width="27" height="16" rx="8"/><path d="M15 20h10"/>
+        </g>
+      </svg>
+      <strong>Footpath Link</strong>
+    </div>
+    <small data-t="scope" class="scope"></small>
+    <select id="language" aria-label="Language"></select>
+  </header>
+  <section class="row split controls app">
+    <div class="row">
+      <label for="pod" data-t="pod"></label>
+      <input type="text" id="pod" inputmode="numeric" maxlength="5" placeholder="12345" autocomplete="off">
+      <button id="read" class="primary"></button>
+    </div>
+    <div class="row">
+      <button id="open" data-t="open"></button>
+      <button id="folder" data-t="folder"></button>
+    </div>
+  </section>
+  <div id="status" role="status" hidden></div>
+  <section class="welcome app" id="welcome">
+    <div>
+      <span class="eyebrow" data-t="local"></span>
+      <h1 data-t="hello"></h1>
+      <p data-t="how"></p>
+      <button id="demo" class="mint" data-t="demo"></button>
+    </div>
+    <svg viewBox="0 0 400 282" aria-hidden="true" id="art">
+      <defs><linearGradient id="green"><stop stop-color="#64dcd3"/><stop offset=".63" stop-color="#c6f890"/><stop offset="1" stop-color="#ffb570"/></linearGradient></defs>
+      <g transform="translate(204 149) rotate(-23)" fill="none">
+        <g stroke="#aee3c8" stroke-opacity=".16" stroke-width=".9">
+          <path d="M-195,-45 H195 M-195,-15 H195 M-195,15 H195 M-195,45 H195 M-195,75 H195"/>
+          <path d="M-150,-75 V75 M-100,-75 V75 M-50,-75 V75 M0,-75 V75 M50,-75 V75 M100,-75 V75 M150,-75 V75"/>
+        </g>
+        <g id="bands" stroke="url(#green)" stroke-linecap="round"></g>
+      </g>
+    </svg>
+  </section>
+  <section id="workspace" hidden>
+    <div class="row split heading">
+      <div><small class="eyebrow" id="source"></small><h1 data-t="title"></h1></div>
+      <div id="counts" class="row"></div>
+    </div>
+    <div class="row split controls">
+      <div class="row"><span id="date"></span><select id="block" class="app"></select></div>
+      <div class="row app">
+        <button id="align" data-t="align"></button>
+        <button id="latest" data-t="latest" hidden></button>
+        <button id="report" data-t="export" class="primary"></button>
+      </div>
+    </div>
+    <p id="match" class="sub"></p>
+    <div class="grid">
+      <section class="scene">
+        <div class="row split">
+          <button id="frame"></button>
+          <div class="row" id="views"><button class="sel">3D</button><button data-t="side"></button><button data-t="top"></button><button data-t="rear"></button></div>
+        </div>
+        <canvas id="foot" tabindex="0" aria-label="3D"></canvas>
+        <div class="row split">
+          <div class="row"><button id="play" class="sel"></button><button id="batch" data-t="ghost"></button></div>
+          <span class="hint" data-t="drag"></span>
+        </div>
+      </section>
+      <section class="card metrics">
+        <div class="row split"><b id="which"></b><div class="row"><button id="prev">←</button><button id="next">→</button></div></div>
+        <h2 id="at"></h2><small id="hz"></small>
+        <input type="range" id="seq" min="1" value="1" aria-label="Cycle">
+        <div id="stats"></div>
+        <button id="one" data-t="one"></button>
+      </section>
+    </div>
+    <section class="card">
+      <div class="row split"><h3 data-t="power"></h3><small data-t="timeline"></small></div>
+      <canvas id="chart" aria-label="Power / W"></canvas>
+      <div class="row split">
+        <div class="row"><button id="data" data-t="data"></button><button id="samples" data-t="samples"></button></div>
+        <small id="extent"></small>
+      </div>
+    </section>
+    <section id="notes" class="card">
+      <div class="row split"><h3 data-t="advice"></h3><small id="origin"></small></div>
+      <div class="app">
+        <div class="row options">
+          <select id="provider" aria-label="AI"><option value="codex">Codex CLI</option><option value="api">OpenAI API</option></select>
+          <label id="modelBox" hidden><span data-t="model"></span> <input id="model" value="gpt-5-mini" maxlength="100"></label>
+          <button id="ask" class="primary" data-t="ask"></button>
+        </div>
+        <p id="providerInfo"></p>
+        <small data-t="private"></small>
+        <details><summary data-t="preview"></summary><pre id="preview"></pre></details>
+      </div>
+      <p id="note" hidden></p>
+    </section>
+    <p class="sub" data-t="method"></p>
+  </section>
+  <footer><span>FOOTPATH LINK · 1.0.0</span><span data-t="offline"></span></footer>
+</main>
+<script>
+'use strict'
+const I18N = /*LOCALIZATION*/{}
+/*ENGINE*/
+/*CLIENT*/
+</script>
+</body>
+</html>

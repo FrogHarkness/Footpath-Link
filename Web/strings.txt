@@ -1,0 +1,72 @@
+lang|English|日本語|한국어|Español|Français|繁體中文|简体中文
+scope|Only for single pods. Stryd Duo has not been tested.|ポッド1台専用です。Stryd Duo は未検証です。|단일 풋팟 전용입니다. Stryd Duo는 아직 테스트하지 않았습니다.|Solo para un pod. Aún no se ha probado con Stryd Duo.|Un seul capteur. Stryd Duo n’a pas encore été testé.|僅適用於單顆感測器，尚未測試 Stryd Duo。|仅适用于单颗脚豆，尚未测试 Stryd Duo。
+pod|Pod ANT+ ID|ポッドの ANT+ ID|풋팟 ANT+ ID|ID ANT+ del pod|ID ANT+ du capteur|感測器 ANT+ 編號|脚豆 ANT+ 编号
+read|Read history|履歴を取得|기록 가져오기|Leer historial|Lire l’historique|讀取歷史記錄|读取历史记录
+stop|Stop|停止|중지|Detener|Arrêter|停止|停止
+open|Open .footdata|.footdata を開く|.footdata 열기|Abrir .footdata|Ouvrir .footdata|開啟 .footdata|打开 .footdata
+align|Match CSV|CSV と照合|CSV 대조|Vincular CSV|Associer un CSV|比對 CSV|匹配 CSV
+latest|Latest RunLab run|RunLab の最新記録|최근 RunLab 기록|Última de RunLab|Dernière course RunLab|RunLab 最新跑步|RunLab 最新跑步
+folder|Archives|保存先|저장 폴더|Archivos|Archives|封存資料夾|存档文件夹
+hello|Explore one stride at a time|一歩ずつ、足の動きを見る|한 주기씩 살펴보는 발의 움직임|Explora cada zancada|Explorez chaque foulée|逐步查看足部軌跡|逐步查看足部轨迹
+how|Wake your pod, enter its ANT+ ID and read its history. You can also open a saved file. Analysis stays on this Mac.|ポッドを動かして起動し、ANT+ ID を入力して履歴を取得します。保存済みのファイルも開けます。解析は Mac 内で行います。|풋팟을 깨우고 ANT+ ID를 입력해 기록을 가져오세요. 저장한 파일도 열 수 있습니다. 분석은 Mac에서 실행됩니다.|Activa el pod, introduce su ID ANT+ y lee el historial. También puedes abrir un archivo guardado. El análisis se realiza en este Mac.|Réveillez le capteur, saisissez son ID ANT+ puis lisez son historique. Vous pouvez aussi ouvrir un fichier enregistré. L’analyse reste sur ce Mac.|喚醒感測器，輸入 ANT+ 編號並讀取歷史記錄。也能開啟已儲存的檔案。分析在這台 Mac 上進行。|轻晃脚豆唤醒，输入 ANT+ 编号并读取历史。也能打开已保存的文件。分析在这台 Mac 上完成。
+demo|Try sample data|サンプルを試す|예시 데이터 보기|Probar ejemplo|Essayer la démo|試用範例資料|试用示例数据
+synthetic|Synthetic demo|デモ用の模擬データ|가상 예시|Ejemplo simulado|Données simulées|模擬資料|模拟数据
+local|Offline analysis|ローカル解析|오프라인 분석|Análisis local|Analyse locale|離線分析|离线分析
+title|Foot motion|足の軌跡|발의 궤적|Trayectoria del pie|Trajectoire du pied|足部軌跡|足部轨迹
+cycles|Cycles|周期数|주기 수|Ciclos|Cycles|週期數|周期数
+points|Samples|サンプル数|표본 수|Muestras|Échantillons|取樣點|采样点
+group|Time block|時間帯|시간 구간|Franja horaria|Plage horaire|時段|时段
+matched|Matched to activity|アクティビティと照合済み|활동 대조 완료|Actividad vinculada|Activité associée|已比對活動|已匹配活动
+unmatched|Pod clock • Gaps over 5 min start a new block. A block can contain multiple runs.|ポッドの時刻。5分を超える間隔で区切るため、複数のランを含む場合があります。|풋팟 시간 기준입니다. 5분 넘게 비면 새 구간으로 나누므로 여러 러닝이 한 구간에 포함될 수 있습니다.|Hora del pod. Los intervalos de más de 5 min separan bloques. Un bloque puede incluir varias carreras.|Heure du capteur. Une pause de plus de 5 min sépare deux blocs. Un bloc peut contenir plusieurs courses.|依感測器時間分組，間隔超過 5 分鐘就分段。同一段可能包含多次跑步。|按脚豆时间分组，间隔超过 5 分钟分段，同一段可能包含多次跑步。
+export|Save report|レポートを保存|보고서 저장|Guardar informe|Enregistrer le rapport|儲存報告|保存报告
+data|All cycles CSV|全周期の CSV|전체 주기 CSV|CSV de ciclos|CSV des cycles|全部週期 CSV|全部周期 CSV
+samples|All points CSV|全サンプルの CSV|전체 표본 CSV|CSV de puntos|CSV des points|所有點位 CSV|全部采样点 CSV
+cycle|Cycle|周期|주기|Ciclo|Cycle|週期|周期
+front|Fore–aft|前後|앞뒤|Longitudinal|Avant-arrière|前後範圍|前后范围
+lat|Lateral|左右|좌우|Lateral|Latéral|側向範圍|侧向范围
+up|Vertical|上下|상하|Vertical|Vertical|上下範圍|上下范围
+side|Side|側面|측면|Lateral|Profil|側視|侧视
+top|Top|上面|위|Superior|Dessus|俯視|俯视
+rear|Rear|背面|후면|Trasera|Arrière|後視|后视
+play|Play|再生|재생|Reproducir|Lecture|播放|播放
+pause|Pause|一時停止|일시정지|Pausar|Pause|暫停|暂停
+ghost|Compare nearby cycles|前後の周期を重ねる|인접 주기 겹치기|Comparar ciclos cercanos|Superposer les cycles voisins|疊加鄰近週期|叠加邻近周期
+relative|Relative|相対|상대|Relativa|Relative|相對軌跡|相对轨迹
+travel|Forward|前進|전진|Avance|Avancée|前進軌跡|前进轨迹
+drag|Drag to rotate|ドラッグで回転|드래그로 회전|Arrastra para girar|Glissez pour pivoter|拖曳旋轉|拖动旋转
+power|Power|パワー|파워|Potencia|Puissance|功率|功率
+speed|Speed|速度|속도|Velocidad|Vitesse|速度|速度
+cad|Est. cadence|推定ピッチ|추정 케이던스|Cadencia est.|Cadence est.|估計步頻|估算步频
+one|Cycle CSV|この周期の CSV|현재 주기 CSV|CSV del ciclo|CSV du cycle|本週期 CSV|本周期 CSV
+timeline|Select a point to inspect that cycle.|点を選んで周期を表示します。|점을 선택해 해당 주기를 살펴보세요.|Elige un punto para ver el ciclo.|Sélectionnez un point pour voir le cycle.|點選資料點查看該週期。|点选数据点查看对应周期。
+method|Estimates from one pod. Relative view subtracts the mean motion of each cycle. Axes and scale have no independent calibration. Gaps are not filled. No left/right comparison.|単一ポッドの推定値です。相対表示では各周期の平均移動分を差し引きます。軸と縮尺は未校正で、欠損は補いません。左右差は判定できません。|한 개의 풋팟에서 추정한 값입니다. 상대 보기에서는 주기별 평균 이동을 뺍니다. 축과 축척은 별도 보정되지 않았고 빈 구간은 채우지 않습니다. 양발 비교는 불가능합니다.|Estimaciones de un pod. La vista relativa resta el movimiento medio del ciclo. Ejes y escala sin calibración independiente. No se rellenan huecos ni se comparan ambos pies.|Estimations d’un seul capteur. La vue relative soustrait le mouvement moyen du cycle. Axes et échelle sans étalonnage indépendant. Aucun comblement des lacunes ni comparaison gauche-droite.|單顆感測器的估計值。相對視圖扣除每個週期的平均移動。座標軸與比例尚未獨立校正。空白段不補點，也無法比較左右腳。|单脚豆估算。相对视图扣除每个周期的平均移动。坐标轴和比例未经独立标定。空白段不补点，无法比较左右脚。
+advice|Running form notes|フォームのアドバイス|러닝 자세 피드백|Consejos de técnica|Conseils de foulée|跑姿建議|跑姿建议
+ask|Generate feedback|アドバイスを生成|피드백 생성|Generar consejos|Générer des conseils|產生建議|生成建议
+preview|Preview statistics|統計のプレビュー|통계 미리보기|Ver estadísticas|Aperçu des statistiques|預覽統計|预览统计
+private|Optional. Only the summary and a fixed prompt go to the selected service. No raw tracks, dates or IDs. Usage limits or fees may apply.|任意です。選択したサービスに統計と固定の指示だけを送ります。生データ、日付、ID は送りません。料金や上限が適用される場合があります。|선택 사항입니다. 요약 통계와 정해진 지시문만 전송합니다. 원본, 날짜, ID는 보내지 않습니다. 요금 또는 한도가 적용될 수 있습니다.|Opcional. Solo se envían estadísticas e instrucciones fijas al servicio elegido. Se excluyen trayectorias, fechas e ID. Puede haber costes o límites de uso.|Facultatif. Seuls les statistiques et un texte fixe sont envoyés au service choisi. Aucune trajectoire brute, date ou ID. Des frais ou quotas peuvent s’appliquer.|選用功能。僅將統計摘要與固定提示傳給所選服務，不傳原始軌跡、日期或編號。可能計費或受用量限制。|可选功能。仅向所选服务发送分组统计和固定提示，不发送原始轨迹、日期或编号。可能计费或占用额度。
+apiHelp|Use your own API key. Enter it in the Mac dialog for this request only.|自分の API キーを Mac のダイアログに入力します。今回限り有効です。|Mac 대화상자에 본인 API 키를 입력하세요. 이번 요청에만 사용합니다.|Introduce tu clave API en el diálogo de macOS. Solo se usará en esta solicitud.|Saisissez votre clé API dans la fenêtre macOS. Elle ne sert que pour cette requête.|請於 Mac 對話框輸入自己的 API 金鑰，僅用於本次請求。|请在 Mac 对话框输入自己的 API 密钥，仅供本次请求使用。
+codexHelp|Uses your existing ChatGPT login in the local Codex CLI.|この Mac の Codex CLI でログイン済みの ChatGPT アカウントを使います。|이 Mac의 Codex CLI에 로그인된 ChatGPT 계정을 사용합니다.|Usa tu sesión de ChatGPT en Codex CLI en este Mac.|Utilise votre connexion ChatGPT dans Codex CLI sur ce Mac.|使用這台 Mac 的 Codex CLI 既有 ChatGPT 登入。|使用这台 Mac 上 Codex CLI 已登录的 ChatGPT 账号。
+model|API model|API モデル|API 모델|Modelo de API|Modèle API|API 模型|API 模型
+insufficient|No comparable speed bands yet. Select a longer steady run.|比較できる速度帯がありません。安定した長めのランを選んでください。|비교할 속도 구간이 없습니다. 더 긴 일정 페이스 러닝을 선택하세요.|No hay grupos comparables. Elige una carrera más larga a ritmo estable.|Aucune plage comparable. Choisissez une course plus longue à allure stable.|沒有可比較的速度區間，請選較長的穩定跑步。|没有可比较的速度区间，请选较长的稳定跑步。
+scan|Looking for your pod…|ポッドを検索中…|풋팟 검색 중…|Buscando el pod…|Recherche du capteur…|正在尋找感測器…|正在寻找脚豆…
+link|Connecting to your pod…|ポッドに接続中…|풋팟에 연결 중…|Conectando al pod…|Connexion au capteur…|正在連線…|正在连接…
+transfer|Receiving history…|履歴を受信中…|기록 수신 중…|Recibiendo historial…|Réception de l’historique…|正在接收歷史記錄…|正在接收历史…
+saved|Saved locally|保存しました|저장됨|Guardado localmente|Enregistré sur ce Mac|已儲存於本機|已保存在本机
+working|Generating feedback…|生成中…|피드백 생성 중…|Generando consejos…|Génération en cours…|正在產生建議…|正在生成建议…
+badId|Enter a valid ANT+ ID (1–65535).|ANT+ ID（1～65535）を入力してください。|ANT+ ID(1~65535)를 입력하세요.|Introduce un ID ANT+ válido (1–65535).|Saisissez un ID ANT+ valide (1–65535).|請輸入有效的 ANT+ 編號（1–65535）。|请输入有效的 ANT+ 编号（1–65535）。
+bluetooth|Enable Bluetooth and allow access in System Settings.|システム設定で Bluetooth を有効にし、アクセスを許可してください。|시스템 설정에서 Bluetooth를 켜고 접근을 허용하세요.|Activa Bluetooth y permite el acceso en Ajustes del Sistema.|Activez Bluetooth et autorisez l’accès dans Réglages Système.|請在系統設定開啟藍牙並允許存取。|请在系统设置打开蓝牙并允许访问。
+missing|No match. Check the ANT+ ID and wake the pod near your Mac.|見つかりません。ID を確認して Mac の近くでポッドを起動してください。|일치하는 기기가 없습니다. ID를 확인하고 Mac 가까이에서 풋팟을 깨우세요.|Sin coincidencias. Verifica el ID y activa el pod cerca del Mac.|Capteur introuvable. Vérifiez son ID et réveillez-le près du Mac.|找不到相符的感測器。請確認編號並在 Mac 旁喚醒。|未找到对应脚豆。请核对编号并在 Mac 旁唤醒。
+running|The pod is recording. Try again after the run.|記録中です。ランの終了後にお試しください。|기록 중입니다. 러닝 후 다시 시도하세요.|El pod está grabando. Inténtalo al terminar.|Enregistrement en cours. Réessayez après la course.|正在記錄，請跑完再試。|正在记录，请跑完再试。
+empty|The pod did not report any pending footpaths.|未同期の軌跡が検出されませんでした。|동기화할 궤적이 감지되지 않았습니다.|El pod no indica trayectorias pendientes.|Aucune trajectoire en attente signalée.|感測器未回報待同步軌跡。|脚豆未报告待同步足迹。
+failed|Transfer incomplete. Check other Bluetooth connections.|転送未完了。他の Bluetooth 接続を確認してください。|전송이 완료되지 않았습니다. 다른 Bluetooth 연결을 확인하세요.|Transferencia incompleta. Revisa otras conexiones Bluetooth.|Transfert incomplet. Vérifiez les autres connexions Bluetooth.|傳輸不完整，請檢查其他藍牙連線。|传输未完成，请检查其他蓝牙连接。
+badFile|Unknown or incomplete .footdata format.|未対応または不完全な .footdata ファイルです。|지원되지 않거나 불완전한 .footdata 파일입니다.|Formato .footdata desconocido o incompleto.|Fichier .footdata inconnu ou incomplet.|.footdata 格式未知或檔案不完整。|.footdata 格式未知或文件不完整。
+badCsv|Check the CSV. UTC and power_W columns are required.|CSV の UTC 列と power_W 列をご確認ください。|CSV의 UTC 및 power_W 열을 확인하세요.|Revisa las columnas UTC y power_W del CSV.|Vérifiez les colonnes UTC et power_W du CSV.|請確認 CSV 含 UTC 和 power_W 欄位。|请确认 CSV 包含 UTC 和 power_W 列。
+badMatch|No reliable time match. The current block is unchanged.|時刻を照合できません。元の表示を維持します。|시간 일치도가 낮아 기존 구간을 유지합니다.|Sin coincidencia temporal fiable. Se conserva el bloque actual.|Pas de correspondance temporelle fiable. Bloc inchangé.|時間比對可信度不足，保留目前的時段。|时间匹配可信度不足，保留当前时段。
+short|The activity is under 1 km.|1 km 未満の記録です。|1km 미만의 활동입니다.|La actividad es inferior a 1 km.|Activité de moins de 1 km.|活動不足 1 公里。|活动不足 1 公里。
+large|This archive exceeds the size limit.|ファイルが上限を超えています。|파일 크기 제한을 초과했습니다.|Se ha superado el límite de tamaño.|Ce fichier dépasse la taille limite.|檔案超過大小限制。|文件超过大小限制。
+io|Cannot read or save the file. Check access and available space.|ファイルを読み書きできません。アクセス権と空き容量をご確認ください。|파일을 읽거나 저장할 수 없습니다. 권한과 저장 공간을 확인하세요.|No se puede leer o guardar el archivo. Revisa permisos y espacio.|Lecture ou écriture impossible. Vérifiez les droits et l’espace libre.|讀寫失敗，請檢查存取權限和空間。|读写失败，请检查权限和可用空间。
+apiFail|API request failed. Check the key, model, quota and network.|API エラー。キー、モデル、利用枠と接続を確認してください。|API 요청 실패. 키, 모델, 한도 및 연결을 확인하세요.|Error de API. Revisa la clave, el modelo, la cuota y la conexión.|Échec de l’API. Vérifiez la clé, le modèle, le quota et le réseau.|API 請求失敗，請檢查金鑰、模型、額度和網路。|API 请求失败，请检查密钥、模型、额度和网络。
+cliFail|Check Codex CLI, ChatGPT sign-in, quota and network.|Codex CLI、ChatGPT ログイン、利用枠と接続をご確認ください。|Codex CLI, ChatGPT 로그인, 한도 및 연결을 확인하세요.|Revisa Codex CLI, tu sesión de ChatGPT, la cuota y la conexión.|Vérifiez Codex CLI, la connexion ChatGPT, le quota et le réseau.|請確認 Codex CLI、ChatGPT 登入、額度與網路。|请检查 Codex CLI、ChatGPT 登录、额度和网络。
+cancel|Cancel|キャンセル|취소|Cancelar|Annuler|取消|取消
+notice|Read saved foot motion from the single pod you select.|選択した単一ポッドから保存済みの軌跡を読み込みます。|선택한 단일 풋팟에서 저장된 궤적을 읽습니다.|Lee el historial del único pod seleccionado.|Lit les trajectoires enregistrées sur le capteur choisi.|從所選的單顆感測器讀取已儲存的軌跡。|从选定的单颗脚豆读取历史足迹。
+offline|Independent reconstruction • Post-run use only|独自の推定軌跡・ラン終了後に使用|독립적인 추정 궤적 · 러닝 후 사용|Reconstrucción independiente · Solo tras la carrera|Reconstruction indépendante · Après la course uniquement|獨立重建 · 僅供跑後分析|独立重建 · 仅供跑后分析
