@@ -240,6 +240,18 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandler, WKNavi
       }
     case "open": pick(false)
     case "csv": pick(true)
+    case "reference":
+      let panel = NSOpenPanel()
+      panel.allowedContentTypes = [.commaSeparatedText]
+      if panel.runModal() == .OK, let url = panel.url {
+        guard let size = try? url.resourceValues(forKeys: [.fileSizeKey]).fileSize,
+          size <= 256 * 1024, let csv = try? String(contentsOf: url, encoding: .utf8)
+        else {
+          event("refCSV", "")
+          return
+        }
+        event("refCSV", csv)
+      }
     case "latest": load(latest, csv: true)
     case "folder":
       do {

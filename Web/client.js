@@ -148,6 +148,7 @@ function show(records, index, alignment = null, note = null, initial = null) {
   match = alignment;
   reportNote = note;
   summary = Motion.summary(R);
+  el("band").value = "0";
   const pool = R.filter((r) => r.step >= 150),
     c = pool.length ? pool : R;
   const mid = [0, 1, 2].map((i) => Motion.median(c.map((r) => r.span[i])));
@@ -193,6 +194,9 @@ function fake() {
 }
 function handle(key, v) {
   switch (key) {
+    case "refCSV":
+      comparison.load(v);
+      break;
     case "init": {
       const l = navigator.language;
       hasLatest = !!v.latest;
@@ -287,6 +291,7 @@ function update() {
   say("frame", T(rel ? "relative" : "travel") + " ⇄");
   say("play", (playing ? "Ⅱ " : "▶ ") + T(playing ? "pause" : "play"));
   say("extent", clock(stamp(R[0])) + " – " + clock(stamp(R[R.length - 1])));
+  comparison.refresh();
   render();
   plot();
 }
@@ -436,7 +441,8 @@ function render() {
           .filter((x) => x !== r)
           .map((x) => coords(x))
       : [],
-    all = sel.concat(...ghost);
+    overlay = comparison.trace,
+    all = sel.concat(...ghost, overlay);
   let co = Math.cos(yaw),
     si = Math.sin(yaw),
     cp = Math.cos(pitch),
@@ -507,6 +513,12 @@ function render() {
       4,
     );
   ghost.forEach((p) => trace(p, "#d5fff350", 1.3));
+  if (overlay.length) {
+    g.save();
+    g.setLineDash([6, 5]);
+    trace(overlay, "#ff9cb8", 2.8);
+    g.restore();
+  }
   trace(sel, "#082b2766", 8);
   let points = sel.map(pos);
   for (let i = 1; i < points.length; i++)
@@ -650,7 +662,18 @@ el("ask").onclick = () => {
 };
 el("report").onclick = () =>
   send("report", {
-    payload: JSON.stringify({ records: R, match, note: reportNote, demo, lang, selected }),
+    payload: JSON.stringify({
+      records: R,
+      match,
+      note: reportNote,
+      demo,
+      lang,
+      selected,
+      benchmark: el("person").value === "other" ? "" : el("person").value,
+      speedOption: el("targetV").value,
+      pointOption: el("probePoint").value,
+      lap: el("laps").value,
+    }),
   });
 el("one").onclick = () => csv("cycle");
 for (const id of ["data", "samples"]) el(id).onclick = () => csv(id);
@@ -665,6 +688,7 @@ for (let i = -5; i <= 5; i++) {
 window.addEventListener("resize", () => {
   if (R.length) update();
 });
+const comparison = setupComparison();
 if (embedded) {
   document.body.classList.add("report");
   const snapshot = JSON.parse(
@@ -674,5 +698,14 @@ if (embedded) {
   );
   changeLanguage(snapshot.lang);
   demo = snapshot.demo;
+  if (snapshot.benchmark && LAB.some((b) => b.id === snapshot.benchmark))
+    el("person").value = snapshot.benchmark;
+  for (const [id, k] of [
+    ["targetV", "speedOption"],
+    ["probePoint", "pointOption"],
+    ["laps", "lap"],
+  ]) {
+    if ([...el(id).options].some((x) => x.value === snapshot[k])) el(id).value = snapshot[k];
+  }
   show(snapshot.records, 0, snapshot.match, snapshot.note, snapshot.selected);
 } else handle("init", {});

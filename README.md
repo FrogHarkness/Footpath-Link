@@ -12,6 +12,8 @@ Replay sampled foot motion after a run. Rotate a cycle in 3D, compare nearby cyc
 
 *The demo uses generated data. Footpath Link is an independent project with no affiliation with Stryd.*
 
+**Version 1.1** overlays nine anonymous elite treadmill cycles. Separate race tables show four named athletes. See [data sources, CSV import and comparison methods](Docs/comparison.md).
+
 ## First run
 
 1. Use a Mac running macOS 13 or later, with Apple silicon or Intel. Unzip the download and move **Footpath Link.app** to Applications. The binary is ad hoc signed and has no Apple notarization. If macOS blocks it, you can review and [build the source](#build-from-source).

@@ -8,6 +8,8 @@
 
 Footpath Link es una aplicación independiente para Mac que permite reproducir el movimiento del pie en 3D después de correr. No está afiliada a Stryd. El análisis local funciona sin cuenta.
 
+La versión 1.1 superpone nueve ciclos anónimos de élite. Los datos de cuatro atletas identificados se presentan en otra tabla. [Fuentes y método](comparison.md).
+
 ## Primeros pasos
 
 1. Necesitas macOS 13 o posterior en un Mac con chip de Apple o Intel. Descomprime el ZIP y mueve la aplicación a Aplicaciones. Esta versión lleva una firma ad hoc y carece de notarización de Apple. Si macOS bloquea la apertura, puedes compilar el código fuente.

@@ -23,7 +23,8 @@ table = json.dumps(strings, ensure_ascii=False)
 (res / 'strings.json').write_text(table)
 s = (web / 'index.html').read_text()
 s = s.replace('/*LOCALIZATION*/{}', table)
-for marker, name in [('STYLE','style.css'), ('ENGINE','engine.js'), ('CLIENT','client.js')]:
+s = s.replace('/*TRACESET*/[]', (web/'reference.json').read_text().strip())
+for marker, name in [('STYLE','style.css'), ('ENGINE','engine.js'), ('COMPARE','compare.js'), ('CLIENT','client.js')]:
     s = s.replace('/*'+marker+'*/', (web/name).read_text())
 (res / 'index.html').write_text(s)
 for lang in langs:
@@ -34,8 +35,8 @@ for lang in langs:
 info = dict(CFBundleIdentifier='io.github.frogharkness.FootpathLink',
             CFBundleDisplayName='Footpath Link', CFBundleName='Footpath Link',
             CFBundleExecutable='FootpathLink', CFBundleIconFile='AppIcon',
-            CFBundlePackageType='APPL', CFBundleShortVersionString='1.0.0',
-            CFBundleVersion='1', CFBundleDevelopmentRegion='en',
+            CFBundlePackageType='APPL', CFBundleShortVersionString='1.1.0',
+            CFBundleVersion='2', CFBundleDevelopmentRegion='en',
             CFBundleLocalizations=langs, NSHighResolutionCapable=True,
             LSMinimumSystemVersion='13.0', NSPrincipalClass='NSApplication',
             NSBluetoothAlwaysUsageDescription=strings['en']['notice'])

@@ -8,6 +8,8 @@
 
 Footpath Link 是獨立開發的 Mac 工具，讓你在跑後以 3D 回看腳部運動軌跡。與 Stryd 官方無關。在本機分析不需要帳號。
 
+1.1 版加入匿名菁英跑者的 9 個實測週期，並另列 4 位具名選手的比賽數據。粉色虛線是參考，彩色實線是目前週期。[來源與方法](comparison.md)。
+
 ## 開始使用
 
 1. 支援 macOS 13 以上的 Apple 晶片與 Intel Mac。解壓縮 ZIP，將 **Footpath Link.app** 拖到「應用程式」。此版本僅採用 ad hoc 簽署，未經 Apple 公證。若 macOS 阻擋開啟，可檢查原始碼並自行建置。

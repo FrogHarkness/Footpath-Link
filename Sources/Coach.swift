@@ -60,6 +60,9 @@ enum Coach {
       Estimated ranges in cm are fore-aft, lateral, vertical after removing mean motion.
       Mention sample counts, one matched-speed observation with units and uncertainty,
       one optional cue and a short comfortable same-speed comparison for next time.
+      Explain how to check whether the cue feels easier on another day. Compare effort
+      at constant speed, incline and shoes. Pod power and foot motion do not measure oxygen
+      cost. Distinguish foot height from body bounce. Never rate efficiency from a trace.
       If little changed, say so. Avoid medical advice, injury claims, pronation or symmetry
       judgments, forced cadence targets and conclusions about unmeasured body parts.
       Up to 120 words or 260 CJK characters. No Markdown.

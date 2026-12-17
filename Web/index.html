@@ -67,12 +67,45 @@
       </div>
     </div>
     <p id="match" class="sub"></p>
+    <section class="card compare" id="compare">
+      <div class="row split">
+        <h3 data-t="elite"></h3>
+        <div class="row">
+          <select id="person" aria-label="3D">
+            <option value="" data-t="off"></option>
+            <option value="004">Elite · RBDS004</option><option value="006">Elite · RBDS006</option><option value="010">Elite · RBDS010</option>
+          </select>
+          <select id="targetV" aria-label="m/s">
+            <option value="0" data-t="nearest"></option>
+            <option value="2.5">2.50 m/s · 6′40″</option><option value="3.5">3.50 m/s · 4′46″</option><option value="4.5">4.50 m/s · 3′42″</option>
+          </select>
+          <select id="probePoint" aria-label="XYZ">
+            <option data-t="proxy" value="0"></option><option data-t="heel" value="1"></option><option data-t="forefoot" value="2"></option>
+          </select>
+        </div>
+      </div>
+      <div id="overlayText">
+        <div class="row split"><span id="delta"></span><button id="closest" data-t="closest"></button></div>
+        <small data-t="inexact" id="inexact"></small>
+      </div>
+      <details><summary data-t="custom"></summary>
+        <p class="sub">R. Fukuchi, C. Fukuchi &amp; M. Duarte · doi:10.6084/m9.figshare.4543435.v5 · CC BY 4.0 · 150 Hz · ΔXYZ</p>
+        <small id="refSource"></small><p class="sub" data-t="customInfo"></p>
+        <code>x_m,y_m,z_m · 20–2000</code>
+        <div class="row"><input type="text" id="credit" placeholder="Athlete · Source" maxlength="90">
+          <input type="number" id="refSpeed" min="1" max="12" step="0.01" placeholder="m/s">
+          <button id="loadRef" type="button">+ XYZ CSV</button>
+          <input type="file" accept=".csv" id="refInput" hidden>
+        </div><small role="status" id="customStatus"></small>
+      </details>
+    </section>
     <div class="grid">
       <section class="scene">
         <div class="row split">
           <button id="frame"></button>
           <div class="row" id="views"><button class="sel">3D</button><button data-t="side"></button><button data-t="top"></button><button data-t="rear"></button></div>
         </div>
+        <div id="refKey" hidden><i></i><span id="rCaption"></span></div>
         <canvas id="foot" tabindex="0" aria-label="3D"></canvas>
         <div class="row split">
           <div class="row"><button id="play" class="sel"></button><button id="batch" data-t="ghost"></button></div>
@@ -87,6 +120,7 @@
         <button id="one" data-t="one"></button>
       </section>
     </div>
+    <section class="card metricTable" id="traceMetrics" hidden></section>
     <section class="card">
       <div class="row split"><h3 data-t="power"></h3><small data-t="timeline"></small></div>
       <canvas id="chart" aria-label="Power / W"></canvas>
@@ -94,6 +128,20 @@
         <div class="row"><button id="data" data-t="data"></button><button id="samples" data-t="samples"></button></div>
         <small id="extent"></small>
       </div>
+    </section>
+    <section class="card" id="analysis">
+      <div class="row split"><h3 data-t="retest"></h3><select id="band" aria-label="m/s"></select></div>
+      <div class="metricTable" id="compareTable"></div>
+      <p class="tip" id="tryNext"></p>
+      <small data-t="econNote"></small>
+    </section>
+    <section class="card">
+      <div class="row split"><h3 data-t="named"></h3><select id="laps" aria-label="London 2017">
+        <option value="3">London 2017 · Lap 3</option><option value="4">London 2017 · Lap 4</option>
+      </select></div>
+      <div class="metricTable" id="race"></div>
+      <small data-t="raceNote"></small>
+      <div class="sub">World Athletics · London 2017 · Men’s Marathon · Tables 5 &amp; 6</div>
     </section>
     <section id="notes" class="card">
       <div class="row split"><h3 data-t="advice"></h3><small id="origin"></small></div>
@@ -111,12 +159,14 @@
     </section>
     <p class="sub" data-t="method"></p>
   </section>
-  <footer><span>FOOTPATH LINK · 1.0.0</span><span data-t="offline"></span></footer>
+  <footer><span>FOOTPATH LINK · 1.1.0</span><span data-t="offline"></span></footer>
 </main>
 <script>
 'use strict'
 const I18N = /*LOCALIZATION*/{}
+const LAB = /*TRACESET*/[]
 /*ENGINE*/
+/*COMPARE*/
 /*CLIENT*/
 </script>
 </body>
