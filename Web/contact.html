@@ -65,11 +65,9 @@
 </section>
 <section id="shoePage" class="card study" hidden>
   <div class="row split">
-    <h3 data-t="shoeTab"></h3>
-    <select id="shoeType" aria-label="ASICS">
+    <h3 id="shoeTitle" data-t="shoeTab"></h3>
+    <select id="shoeType" aria-labelledby="shoeTitle">
       <option value="unknown" data-t="unset"></option>
-      <option value="m">ASICS MAGIC SPEED 3 · M</option>
-      <option value="w">ASICS MAGIC SPEED 3 · W</option>
       <option value="custom" data-t="manualShoe"></option>
     </select>
   </div>
@@ -89,7 +87,7 @@
       <div class="fields">
         <label><span data-t="shoeModel"></span><input id="shoeName" maxlength="80" /></label>
         <div class="fieldRow">
-          <label>EU<input id="shoeSize" type="number" min="25" max="55" step=".5" /></label
+          <label>EU<input id="shoeSize" type="number" min="25" max="55" step=".1" /></label
           ><label
             ><span data-t="podFoot"></span
             ><select id="shoeFoot">
@@ -105,14 +103,14 @@
               type="number"
               min="1"
               max="80"
-              step=".5" /></label
+              step=".1" /></label
           ><label
             ><span data-t="forefoot"></span> · mm<input
               id="shoeFront"
               type="number"
               min="1"
               max="80"
-              step=".5"
+              step=".1"
           /></label>
         </div>
         <label
@@ -130,7 +128,7 @@
       </div>
     </div>
     <p data-t="shoeNote" class="tip"></p>
-    <small>ASICS Technical Brochure BH23 · p. 21 · M 36/29 mm · W 35/28 mm</small>
+    <small id="shoeSource"></small>
   </div>
   <p class="sub" data-t="localShoe"></p>
 </section>

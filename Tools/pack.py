@@ -25,6 +25,7 @@ s = (web / 'index.html').read_text()
 s = s.replace('/*LOCALIZATION*/{}', table)
 s = s.replace('/*TRACESET*/[]', (web/'reference.json').read_text().strip())
 s = s.replace('<!--CONTACT-->', (web/'contact.html').read_text())
+s = s.replace('/*SHOES*/[]', (web/'shoes.json').read_text().strip())
 s = s.replace('/*ANKLE_DATA*/[]', (web/'ankle.json').read_text().strip())
 for marker, name in [('STYLE','style.css'), ('ENGINE','engine.js'), ('COMPARE','compare.js'), ('CONTACTSTYLE','contact.css'),
                      ('CONTACT','contact.js'), ('ANKLE','ankle.js'), ('SHOE','shoe.js'),

@@ -1,12 +1,16 @@
 # Footpath Link
 
+Cette intégration communautaire non officielle **n’est ni affiliée à Stryd, ni approuvée ou prise en charge par Stryd**.
+
 **Un seul capteur. Stryd Duo n’a pas encore été testé.**
 
 [English](../README.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [繁體中文](zh-Hant.md) · [简体中文](zh-Hans.md)
 
 [Télécharger pour macOS](https://github.com/FrogHarkness/Footpath-Link/releases/latest/download/Footpath-Link-macOS-universal.zip) · [SHA-256](https://github.com/FrogHarkness/Footpath-Link/releases/latest/download/SHA256SUMS) · [Compiler le code source](../README.md#build-from-source)
 
-Footpath Link est une application Mac indépendante qui permet de revoir en 3D le mouvement du pied après une course. Elle n’est pas affiliée à Stryd. L’analyse locale fonctionne sans compte.
+Footpath Link est une application Mac indépendante qui permet de revoir en 3D le mouvement du pied après une course. L’analyse locale fonctionne sans compte.
+
+**1.2** · [Appui, fatigue et modèles de chaussures](contact.md) · [14 modèles et 19 préréglages](shoes.md)
 
 La version 1.1 superpose neuf cycles anonymes de coureurs élites. Un tableau distinct présente les mesures de quatre athlètes nommés. [Sources et méthode](comparison.md).
 

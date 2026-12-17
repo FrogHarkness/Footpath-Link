@@ -1,12 +1,16 @@
 # Footpath Link
 
+커뮤니티에서 만든 비공식 연동 도구이며 **Stryd와 제휴 관계가 없고 Stryd의 승인이나 지원을 받지 않습니다**.
+
 **단일 풋팟 전용입니다. Stryd Duo는 아직 테스트하지 않았습니다.**
 
 [English](../README.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [繁體中文](zh-Hant.md) · [简体中文](zh-Hans.md)
 
 [macOS용 다운로드](https://github.com/FrogHarkness/Footpath-Link/releases/latest/download/Footpath-Link-macOS-universal.zip) · [SHA-256](https://github.com/FrogHarkness/Footpath-Link/releases/latest/download/SHA256SUMS) · [소스에서 빌드](../README.md#build-from-source)
 
-Footpath Link는 러닝 후 발의 움직임을 3D로 살펴볼 수 있는 독립적인 Mac 앱입니다. Stryd와 제휴 관계가 없으며 로컬 분석에는 계정이 필요하지 않습니다.
+Footpath Link는 러닝 후 발의 움직임을 3D로 살펴볼 수 있는 독립적인 Mac 앱입니다. 로컬 분석에는 계정이 필요하지 않습니다.
+
+**1.2** · [접지 및 피로 분석과 신발 설정](contact.md) · [14개 모델과 19개 프리셋](shoes.md)
 
 1.1 버전은 익명 엘리트 러너의 9개 주기를 겹쳐 보여 줍니다. 실명 선수 4명의 경기 측정값은 별도 표에 표시됩니다. [출처 및 방법](comparison.md).
 

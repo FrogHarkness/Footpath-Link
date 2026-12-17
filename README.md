@@ -1,5 +1,7 @@
 # Footpath Link
 
+This is an unofficial community integration and is **not affiliated with, endorsed by, or supported by Stryd**.
+
 **Only for single pods. Stryd Duo has not been tested.**
 
 [English](README.md) · [日本語](Docs/ja.md) · [한국어](Docs/ko.md) · [Español](Docs/es.md) · [Français](Docs/fr.md) · [繁體中文](Docs/zh-Hant.md) · [简体中文](Docs/zh-Hans.md)
@@ -10,9 +12,9 @@ Replay sampled foot motion after a run. Rotate a cycle in 3D, compare nearby cyc
 
 ![Footpath Link showing synthetic foot motion, one cycle and its position on the power chart](Docs/preview.png)
 
-*The demo uses generated data. Footpath Link is an independent project with no affiliation with Stryd.*
+*The demo uses generated data.*
 
-**Version 1.2** adds a 100 ms lateral motion chart, fatigue markers, distance splits, editable shoe geometry and a separate ankle replay. See [methods and interpretation](Docs/contact.md).
+**Version 1.2** adds a 100 ms lateral motion chart, fatigue markers, distance splits, [19 adjustable presets across 14 running shoe models](Docs/shoes.md) and a separate ankle replay. See [methods and interpretation](Docs/contact.md).
 
 The 3D comparison overlays nine anonymous elite treadmill cycles. Separate race tables show four named athletes. See [data sources, CSV import and comparison methods](Docs/comparison.md).
 

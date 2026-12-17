@@ -1,12 +1,16 @@
 # Footpath Link
 
+這是社群開發的非官方整合工具，**與 Stryd 無隸屬或合作關係，亦未獲 Stryd 認可或支援**。
+
 **僅適用於單顆感測器，尚未測試 Stryd Duo。**
 
 [English](../README.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [繁體中文](zh-Hant.md) · [简体中文](zh-Hans.md)
 
 [下載 macOS 版](https://github.com/FrogHarkness/Footpath-Link/releases/latest/download/Footpath-Link-macOS-universal.zip) · [SHA-256](https://github.com/FrogHarkness/Footpath-Link/releases/latest/download/SHA256SUMS) · [從原始碼建置](../README.md#build-from-source)
 
-Footpath Link 是獨立開發的 Mac 工具，讓你在跑後以 3D 回看腳部運動軌跡。與 Stryd 官方無關。在本機分析不需要帳號。
+Footpath Link 是獨立開發的 Mac 工具，讓你在跑後以 3D 回看腳部運動軌跡。在本機分析不需要帳號。
+
+**1.2** · [接地、疲勞分析與鞋款預設](contact.md) · [14 款跑鞋、19 個預設](shoes.md)
 
 1.1 版加入匿名菁英跑者的 9 個實測週期，並另列 4 位具名選手的比賽數據。粉色虛線是參考，彩色實線是目前週期。[來源與方法](comparison.md)。
 

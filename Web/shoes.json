@@ -1,0 +1,173 @@
+[
+  {
+    "id": "m",
+    "name": "ASICS MAGIC SPEED 3",
+    "variant": "M",
+    "heel": 36,
+    "front": 29,
+    "source": "ASICS Technical Brochure · p. 21",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=21"
+  },
+  {
+    "id": "w",
+    "name": "ASICS MAGIC SPEED 3",
+    "variant": "W",
+    "heel": 35,
+    "front": 28,
+    "source": "ASICS Technical Brochure · p. 21",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=21"
+  },
+  {
+    "id": "kayano30m",
+    "name": "ASICS GEL-KAYANO 30",
+    "variant": "M",
+    "heel": 40,
+    "front": 30,
+    "source": "ASICS Technical Brochure · p. 8",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=8"
+  },
+  {
+    "id": "kayano30w",
+    "name": "ASICS GEL-KAYANO 30",
+    "variant": "W",
+    "heel": 39,
+    "front": 29,
+    "source": "ASICS Technical Brochure · p. 8",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=8"
+  },
+  {
+    "id": "gt2000-12m",
+    "name": "ASICS GT-2000 12",
+    "variant": "M",
+    "heel": 36,
+    "front": 28,
+    "source": "ASICS Technical Brochure · p. 11",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=11"
+  },
+  {
+    "id": "gt2000-12w",
+    "name": "ASICS GT-2000 12",
+    "variant": "W",
+    "heel": 35,
+    "front": 27,
+    "source": "ASICS Technical Brochure · p. 11",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=11"
+  },
+  {
+    "id": "nimbus25m",
+    "name": "ASICS GEL-NIMBUS 25",
+    "variant": "M",
+    "heel": 41.5,
+    "front": 33.5,
+    "source": "ASICS Technical Brochure · p. 13",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=13"
+  },
+  {
+    "id": "nimbus25w",
+    "name": "ASICS GEL-NIMBUS 25",
+    "variant": "W",
+    "heel": 40.5,
+    "front": 32.5,
+    "source": "ASICS Technical Brochure · p. 13",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=13"
+  },
+  {
+    "id": "cumulus25m",
+    "name": "ASICS GEL-CUMULUS 25",
+    "variant": "M",
+    "heel": 37.5,
+    "front": 29.5,
+    "source": "ASICS Technical Brochure · p. 14",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=14"
+  },
+  {
+    "id": "cumulus25w",
+    "name": "ASICS GEL-CUMULUS 25",
+    "variant": "W",
+    "heel": 36.5,
+    "front": 28.5,
+    "source": "ASICS Technical Brochure · p. 14",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=14"
+  },
+  {
+    "id": "superblast",
+    "name": "ASICS SUPERBLAST",
+    "variant": "Unisex",
+    "heel": 45.5,
+    "front": 37.5,
+    "source": "ASICS Technical Brochure · p. 22",
+    "url": "https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=22"
+  },
+  {
+    "id": "evo-sl",
+    "name": "adidas Adizero EVO SL",
+    "variant": "",
+    "heel": 38,
+    "front": 32,
+    "source": "adidas · KI7351",
+    "url": "https://www.adidas.com/qa/en/adizero-evo-sl-shoes/KI7351.html"
+  },
+  {
+    "id": "adios4",
+    "name": "adidas Adizero Adios Pro 4",
+    "variant": "",
+    "heel": 39,
+    "front": 33,
+    "source": "adidas · JQ4446",
+    "url": "https://www.adidas.com/om/en/adizero-adios-pro-4-shoes/JQ4446.html"
+  },
+  {
+    "id": "speed4",
+    "name": "Saucony Endorphin Speed 4",
+    "variant": "London",
+    "heel": 36,
+    "front": 28,
+    "source": "Saucony · London",
+    "url": "https://www.saucony.com/UK/en_GB/london-endorphin-speed-4/59010M.html"
+  },
+  {
+    "id": "peg41",
+    "name": "Nike Pegasus 41",
+    "variant": "",
+    "heel": 33.6,
+    "front": 22.2,
+    "source": "RunRepeat",
+    "url": "https://runrepeat.com/nike-pegasus-41"
+  },
+  {
+    "id": "vf3",
+    "name": "Nike Vaporfly 3",
+    "variant": "",
+    "heel": 37.1,
+    "front": 26,
+    "source": "RunRepeat",
+    "url": "https://runrepeat.com/nike-zoom-x-vaporfly-next-3"
+  },
+  {
+    "id": "clifton9",
+    "name": "HOKA Clifton 9",
+    "variant": "",
+    "heel": 32.7,
+    "front": 26.6,
+    "source": "RunRepeat",
+    "url": "https://runrepeat.com/hoka-clifton-9"
+  },
+  {
+    "id": "ghost16",
+    "name": "Brooks Ghost 16",
+    "variant": "",
+    "heel": 35.1,
+    "front": 22.7,
+    "source": "RunRepeat",
+    "url": "https://runrepeat.com/brooks-ghost-16"
+  },
+  {
+    "id": "1080v14",
+    "name": "New Balance Fresh Foam X 1080 v14",
+    "variant": "",
+    "heel": 37,
+    "front": 32.8,
+    "source": "RunRepeat",
+    "url": "https://runrepeat.com/new-balance-fresh-foam-x-1080-v14"
+  }
+]

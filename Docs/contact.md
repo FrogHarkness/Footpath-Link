@@ -12,7 +12,7 @@ Open a recording, match the corresponding CSV and select **Contact & fatigue**. 
 
 ## Shoe and privacy
 
-The [ASICS technical brochure, page 21](https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=21) lists total heel and forefoot heights of 36 and 29 mm for men and 35 and 28 mm for women. The adjustable illustration uses a 280 mm display length until an outsole measurement is entered. EU size is a label. The plate, width, rocker, upper and pod position are schematic. Editing them leaves the data unchanged.
+See [all shoe presets and their sources](shoes.md). The [ASICS technical brochure, page 21](https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=21) lists total heel and forefoot heights of 36 and 29 mm for men and 35 and 28 mm for women. The adjustable illustration uses a 280 mm display length until an outsole measurement is entered. EU size is a label. The plate, width, rocker, upper and pod position are schematic. Editing them leaves the data unchanged.
 
 The app keys local preferences by the first sample timestamp of the current recording selection. Matching a CSV can change that selection. An exported HTML file contains the recording, settings, timestamps and any saved feedback. Changes made in a standalone viewer last for that session. Optional feedback accepts only numeric fields, including group sizes, speeds, range, IQR, assumed delay, a split flag and sensitivity deltas. See the preview before sending.
 

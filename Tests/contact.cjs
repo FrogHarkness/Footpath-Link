@@ -57,3 +57,15 @@ for (const b of require("../Web/ankle.json")) {
   assert.ok(b.ankle.length > 30);
 }
 console.log("Contact, stride windows, speed filters, distance bins and lab data passed");
+
+const shoes = require("../Web/shoes.json");
+assert.equal(new Set(shoes.map((s) => s.id)).size, shoes.length);
+assert.equal(new Set(shoes.map((s) => s.name)).size, 14);
+assert.equal(shoes.length, 19);
+for (const s of shoes) {
+  assert.ok(s.front > 0 && s.front <= s.heel && s.heel <= 80);
+  assert.ok(s.source && s.url.startsWith("https://"));
+}
+const magic = shoes.find((s) => s.id === "m");
+assert.deepEqual([magic.name, magic.heel, magic.front], ["ASICS MAGIC SPEED 3", 36, 29]);
+console.log("Shoe preset IDs, geometry, sources and legacy profiles passed");

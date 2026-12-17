@@ -144,3 +144,7 @@ labNote|Public treadmill data from other runners. Right ankle markers and force 
 axisX|Fore–aft|前後|전후|Anteroposterior|Avant-arrière|前後|前后
 axisY|Lateral|左右|좌우|Lateral|Latéral|側向|侧向
 axisZ|Vertical|上下|수직|Vertical|Vertical|垂直|垂直
+community|This is an unofficial community integration and is|これはコミュニティによる非公式の連携ツールです。|커뮤니티에서 만든 비공식 연동 도구이며|Esta integración no oficial de la comunidad|Cette intégration communautaire non officielle|這是社群開發的非官方整合工具，|这是社区开发的非官方集成工具，
+independent|not affiliated with, endorsed by, or supported by Stryd.|Stryd との提携はなく、同社の公認やサポートも受けていません。|Stryd와 제휴 관계가 없고 Stryd의 승인이나 지원을 받지 않습니다.|no está afiliada a Stryd ni cuenta con su aval o soporte.|n’est ni affiliée à Stryd, ni approuvée ou prise en charge par Stryd.|與 Stryd 無隸屬或合作關係，亦未獲 Stryd 認可或支援。|与 Stryd 无隶属或合作关系，也未获 Stryd 认可或支持。
+brandSpec|Brand specifications|メーカー公表値|브랜드 공식 수치|Datos de la marca|Données de la marque|品牌標稱|品牌标称
+sampleSpec|Lab sample · sizes may differ|実測値・サイズにより異なります|실측 표본 · 사이즈별 차이 있음|Muestra de laboratorio · varía según la talla|Mesure en laboratoire · varie selon la pointure|樣鞋實測，尺碼不同可能有差異|样鞋实测，尺码不同可能有差异

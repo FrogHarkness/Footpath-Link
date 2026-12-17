@@ -7,6 +7,13 @@ function setupShoe(changed) {
     drag;
   const keys = ["type", "name", "size", "foot", "heel", "front", "len", "mount"];
   const input = (k) => el("shoe" + k[0].toUpperCase() + k.slice(1));
+  const presets = new Map(SHOES.map((s) => [s.id, s]));
+  const select = input("type");
+  const custom = select.lastElementChild;
+  for (const s of SHOES) {
+    const label = [s.name, s.variant].filter(Boolean).join(" · ");
+    select.add(new Option(label, s.id), custom);
+  }
   function get() {
     const data = {};
     for (const k of keys) {
@@ -20,14 +27,14 @@ function setupShoe(changed) {
     return data;
   }
   function set(p) {
-    const isPreset = ["m", "w"].includes(p.type);
+    const preset = presets.get(p.type);
     const a = {
       type: "unknown",
-      name: isPreset ? "ASICS MAGIC SPEED 3" : "",
+      name: preset?.name || "",
       size: null,
       foot: "?",
-      heel: p.type === "m" ? 36 : p.type === "w" ? 35 : null,
-      front: p.type === "m" ? 29 : p.type === "w" ? 28 : null,
+      heel: preset?.heel ?? null,
+      front: preset?.front ?? null,
       len: null,
       mount: 54,
       ...p,
@@ -41,7 +48,7 @@ function setupShoe(changed) {
     if (p.type === "unknown") return T("shoeTab") + " · " + T("unset");
     return [
       p.name || T("manualShoe"),
-      ["w", "m"].includes(p.type) ? p.type.toUpperCase() : "",
+      presets.get(p.type)?.variant,
       p.size ? "EU " + p.size : "",
       T(p.foot === "L" ? "left" : p.foot === "R" ? "right" : "unset"),
       (p.heel ?? "—") + " / " + (p.front ?? "—") + " mm",
@@ -68,6 +75,13 @@ function setupShoe(changed) {
       L = p.len || 280,
       A = p.heel,
       F = p.front;
+    const source = presets.get(p.type)?.source;
+    say(
+      "shoeSource",
+      source
+        ? T(source === "RunRepeat" ? "sampleSpec" : "brandSpec") + " · " + source
+        : T("manualShoe"),
+    );
     say("shoeCaption", caption());
     say("drop", T("dropLabel") + " " + (A && F ? +(A - F).toFixed(1) + " mm" : "—"));
     say("mountValue", p.mount + "%");
@@ -160,7 +174,7 @@ function setupShoe(changed) {
           ],
           (t, v) =>
             tone(
-              i === 2 && p.type === "custom" ? layers[1][2] : rgb,
+              i === 2 && !["m", "w"].includes(p.type) ? layers[1][2] : rgb,
               0.87 + 0.13 * v + 0.05 * cos(5 * t),
             ),
         );
