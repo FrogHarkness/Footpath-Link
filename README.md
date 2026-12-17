@@ -12,7 +12,9 @@ Replay sampled foot motion after a run. Rotate a cycle in 3D, compare nearby cyc
 
 *The demo uses generated data. Footpath Link is an independent project with no affiliation with Stryd.*
 
-**Version 1.1** overlays nine anonymous elite treadmill cycles. Separate race tables show four named athletes. See [data sources, CSV import and comparison methods](Docs/comparison.md).
+**Version 1.2** adds a 100 ms lateral motion chart, fatigue markers, distance splits, editable shoe geometry and a separate ankle replay. See [methods and interpretation](Docs/contact.md).
+
+The 3D comparison overlays nine anonymous elite treadmill cycles. Separate race tables show four named athletes. See [data sources, CSV import and comparison methods](Docs/comparison.md).
 
 ## First run
 
@@ -45,7 +47,7 @@ Both modes use an online service and can incur usage charges or count against pl
 
 A cycle is an estimate of the motion of one pod. The relative view removes each cycle’s average motion. The other view adds the estimated displacement back. The axes and scale have no independent calibration. The app leaves gaps between sampled cycles, and cannot compare left and right feet. Use the display for personal comparison only.
 
-For feedback, the app groups eligible cycles into 0.25 m/s speed bands. It compares earlier and later medians only when each half has at least five samples and their median speeds differ by at most 0.05 m/s. Up to six bands are sent. A note describes one run and can be wrong. It is not a medical assessment.
+For feedback, the app groups eligible cycles into 0.25 m/s speed bands. It compares earlier and later medians only when each half has at least five samples and their median speeds differ by at most 0.05 m/s. Up to six bands are sent. When eligible, the selected contact window adds two numeric group summaries and three timing checks. Shoe profiles and distance splits stay local. A note describes one run and can be wrong. It is not a medical assessment.
 
 ## Build from source
 
@@ -65,6 +67,8 @@ To check a download, put the ZIP and [SHA256SUMS](https://github.com/FrogHarknes
 ```sh
 mkdir -p build
 node Tests/engine.cjs
+node Tests/compare.cjs
+node Tests/contact.cjs
 xcrun swiftc Sources/PodReader.swift Sources/Coach.swift Tests/main.swift -o build/tests
 ./build/tests
 ```

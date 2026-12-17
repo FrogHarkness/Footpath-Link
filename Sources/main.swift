@@ -76,6 +76,7 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandler, WKNavi
         "pod": settings.string(forKey: "pod") ?? "",
         "provider": settings.string(forKey: "provider") ?? "codex",
         "model": settings.string(forKey: "model") ?? "gpt-5-mini",
+        "studies": settings.dictionary(forKey: "studyProfiles") as? [String: String] ?? [:],
         "latest": fm.fileExists(atPath: latest.path),
       ])
   }
@@ -230,6 +231,13 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandler, WKNavi
     }
     guard !generating && reader == nil else { return }
     switch action {
+    case "study":
+      guard let key = m["key"] as? String, Int(key) != nil, let value = m["value"] as? String,
+        value.utf8.count < 4096
+      else { return }
+      var profiles = settings.dictionary(forKey: "studyProfiles") as? [String: String] ?? [:]
+      profiles[key] = value
+      settings.set(profiles, forKey: "studyProfiles")
     case "settings":
       settings.set(lang, forKey: "lang")
       settings.set(m["provider"] as? String == "api" ? "api" : "codex", forKey: "provider")
@@ -274,7 +282,7 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandler, WKNavi
           of: "<!--REPORT-->", with: "<template id=\"archive\">\(encoded)</template>"))
     case "export":
       if let body = m["body"] as? String, let file = m["file"] as? String,
-        ["cycle", "cycles", "samples"].contains(file)
+        ["cycle", "cycles", "samples", "contact100", "segments"].contains(file)
       {
         save(file + ".csv", body)
       }

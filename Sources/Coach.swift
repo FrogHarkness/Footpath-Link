@@ -12,6 +12,16 @@ struct Snapshot: Codable {
     let m_s: [Double]
     let early, late: Stats
   }
+  struct ContactGroup: Codable {
+    let n: Int
+    let speed_m_s, range_mm, end_iqr_mm: Double
+  }
+  struct ContactComparison: Codable {
+    let start_offset_ms, manual_split: Int
+    let earlier, later: ContactGroup
+    let delta_at_0_20_40_ms: [Double]
+  }
+  let contact100: ContactComparison?
   let cycle_count: Int
   let comparisons: [Comparison]
 
@@ -28,6 +38,15 @@ struct Snapshot: Codable {
           }
       })
     else { return nil }
+    if let c = s.contact100 {
+      guard (0...40).contains(c.start_offset_ms), (0...1).contains(c.manual_split),
+        c.delta_at_0_20_40_ms.count == 3,
+        [c.earlier, c.later].allSatisfy({
+          $0.n >= 5 && $0.n <= s.cycle_count && $0.range_mm >= 0 && $0.end_iqr_mm >= 0
+        }),
+        abs(c.earlier.speed_m_s - c.later.speed_m_s) <= 0.051
+      else { return nil }
+    }
     let encoder = JSONEncoder()
     encoder.outputFormatting = [.sortedKeys]
     guard let clean = try? encoder.encode(s) else { return nil }
@@ -65,6 +84,10 @@ enum Coach {
       cost. Distinguish foot height from body bounce. Never rate efficiency from a trace.
       If little changed, say so. Avoid medical advice, injury claims, pronation or symmetry
       judgments, forced cadence targets and conclusions about unmeasured body parts.
+      If present, contact100 compares lateral pod range and endpoint IQR in the first
+      100 ms after estimated contact. Mention when later minus earlier changes sign at
+      alternate offsets. A manual split marks perceived fatigue only. Never infer fatigue,
+      ankle stability, or actual touchdown timing from these numbers.
       Up to 120 words or 260 CJK characters. No Markdown.
       \(summary)
       """

@@ -52,6 +52,12 @@ function status(key = "", bad = false, suffix = "") {
 function busy(mode = "") {
   working = mode;
   document
+    .querySelectorAll(
+      "#cSpeed,#cLag,#cSplit,#resetLag,#shoePage input,#shoeType,#shoeFoot,#segmentSize,#saveContact,#saveSegments",
+    )
+    .forEach((e) => (e.disabled = !!mode));
+  if (!el("noRun").hidden) el("saveContact").disabled = true;
+  document
     .querySelectorAll(".app input,.app button,.app select,select.app,#language")
     .forEach((e) => (e.disabled = !!mode));
   el("read").disabled = !!mode && mode !== "reading";
@@ -140,7 +146,7 @@ function refresh() {
   say("note", reportNote?.text || "");
   say("origin", reportNote ? reportNote.source + " · " + I18N[reportNote.lang].lang : "");
   busy(working);
-  update();
+  study.refresh();
 }
 function show(records, index, alignment = null, note = null, initial = null) {
   R = records;
@@ -148,6 +154,7 @@ function show(records, index, alignment = null, note = null, initial = null) {
   match = alignment;
   reportNote = note;
   summary = Motion.summary(R);
+  study.reset();
   el("band").value = "0";
   const pool = R.filter((r) => r.step >= 150),
     c = pool.length ? pool : R;
@@ -198,6 +205,7 @@ function handle(key, v) {
       comparison.load(v);
       break;
     case "init": {
+      study.init(v.studies);
       const l = navigator.language;
       hasLatest = !!v.latest;
       el("pod").value = v.pod || "";
@@ -374,6 +382,9 @@ function csv(file) {
     ];
   }
   const body = lines.join("\r\n") + "\r\n";
+  saveCSV(file, body);
+}
+function saveCSV(file, body) {
   if (native && !embedded) send("export", { file, body });
   else {
     const a = document.createElement("a");
@@ -666,6 +677,7 @@ el("report").onclick = () =>
       records: R,
       match,
       note: reportNote,
+      study: study.snapshot(),
       demo,
       lang,
       selected,
@@ -686,9 +698,13 @@ for (let i = -5; i <= 5; i++) {
   el("bands").append(path);
 }
 window.addEventListener("resize", () => {
-  if (R.length) update();
+  if (R.length) {
+    if (!el("pathPage").hidden) update();
+    else study.resize();
+  }
 });
 const comparison = setupComparison();
+const study = setupStudy();
 if (embedded) {
   document.body.classList.add("report");
   const snapshot = JSON.parse(
@@ -707,5 +723,6 @@ if (embedded) {
   ]) {
     if ([...el(id).options].some((x) => x.value === snapshot[k])) el(id).value = snapshot[k];
   }
+  study.restore(snapshot.study);
   show(snapshot.records, 0, snapshot.match, snapshot.note, snapshot.selected);
 } else handle("init", {});

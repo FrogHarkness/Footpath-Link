@@ -113,6 +113,7 @@ const Motion = (() => {
       gct: column("gct_ms", "触地_ms"),
       vo: column("vo_cm", "垂直振幅_cm"),
       speed: column("speed_m_s", "速度_m_s"),
+      motion: column("motion", "状态_0静止1走2跑3未知"),
       dist: column("distance_m", "累计距离_m"),
     };
     if (time < 0 || power < 0 || rows.length > 200000) throw Error("badCsv");
@@ -172,6 +173,7 @@ const Motion = (() => {
     if (!best || best.corr < 0.8 || best.mae > 20) throw Error("badMatch");
     return {
       offset: best.lag,
+      distance: map.get(last).dist,
       r: round(best.corr, 4),
       mae: round(best.mae, 3),
       first,

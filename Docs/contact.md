@@ -1,0 +1,21 @@
+# Contact and fatigue
+
+Open a recording, match the corresponding CSV and select **Contact & fatigue**. Cumulative distance in metres (`distance_m` or `累计距离_m`) enables splits. A CSV without distance can still provide contact time. Without a CSV, the pod can supply only a provisional motion window.
+
+## Reading a run
+
+- The default band is near 6 min/km when it has at least ten cycles. Otherwise the app selects a populated band. The tolerance is ±0.10 m/s. Duplicate timestamps are dropped. The app requires cadence of at least 150 steps/min, agreement within 0.20 m/s when reference speed exists, running status when supplied, and plausible ground contact time (GCT) when present.
+- The first forward maximum in a relative cycle plus a user-adjustable 0–40 ms delay defines estimated touchdown. This is an unvalidated timing assumption. Lateral offsets start at zero and wrap across the cycle boundary. Thin curves show up to 120 cycles. The bold curves show pointwise medians on a 5 ms interpolated grid. The range calculation includes original samples and interpolated endpoints. It reports the median of per-cycle peak-to-peak distances. The endpoint IQR measures the middle half of the signed displacements at 100 ms. GCT CV is the sample standard deviation divided by the mean, as a percentage.
+- With no fatigue marker, the comparison splits selected samples by count in time order. Choose a distance or time if you remember when you began feeling tired. Distance markers use the first eligible sample at or beyond the boundary. Differences are later minus earlier. The app requires at least five cycles per group and a median speed gap no greater than 0.05 m/s to compare. It checks the sign again at 0, 20 and 40 ms. These thresholds are display choices. Neither a consistent sign nor a late change proves fatigue.
+- Switch between 250 m, 500 m, 1 km, 2 km and 5 km. Each bin includes its starting distance. The final bin also includes the finish. Empty bins stay visible. Pace uses the median sampled running speed, so it can differ from elapsed split pace. Check both speeds before comparing rows. The last four columns summarize the selected band and suppress lateral metrics below five cycles. Use the two CSV controls for the selected cycles and split summaries.
+- Single-pod displacement is affected by the mounting point, shoe movement, pace and terrain. Sign, physical scale and absolute contact timing lack independent calibration. The app does not infer joint stability, pronation, fatigue severity, or injury risk.
+
+## Shoe and privacy
+
+The [ASICS technical brochure, page 21](https://www.asics.com/nz/en-nz/media/wysiwyg/AS-0250_AW23_TechBrochure_NZ.pdf#page=21) lists total heel and forefoot heights of 36 and 29 mm for men and 35 and 28 mm for women. The adjustable illustration uses a 280 mm display length until an outsole measurement is entered. EU size is a label. The plate, width, rocker, upper and pod position are schematic. Editing them leaves the data unchanged.
+
+The app keys local preferences by the first sample timestamp of the current recording selection. Matching a CSV can change that selection. An exported HTML file contains the recording, settings, timestamps and any saved feedback. Changes made in a standalone viewer last for that session. Optional feedback accepts only numeric fields, including group sizes, speeds, range, IQR, assumed delay, a split flag and sensitivity deltas. See the preview before sending.
+
+## Ankle replay
+
+The [Fukuchi, Fukuchi and Duarte running dataset v5](https://doi.org/10.6084/m9.figshare.4543435.v5) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Footpath Link adapted nine right-foot treadmill stance intervals from the [reference trials](comparison.md). The ankle and knee centers were estimated from paired static markers and a least-squares rigid fit to four shank markers. Marker coordinates at 150 Hz were interpolated onto the 300 Hz force timeline. Signals were low-pass filtered at 10 Hz. Stance uses a 20 N vertical-force threshold. Horizontal motion includes compensation for treadmill speed. The drawing follows reconstructed centers and heel and metatarsal markers. The sole outline is illustrative. No personal ankle coordinates are reconstructed.

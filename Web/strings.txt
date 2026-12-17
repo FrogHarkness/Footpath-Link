@@ -94,3 +94,53 @@ later|Later|後半|후반|Final|Fin|後段|后段
 bodyVO|Body oscillation|体の上下動|신체 수직 진동|Oscilación del cuerpo|Oscillation du corps|身體垂直振幅|身体垂直振幅
 drill|Next run, keep speed, incline and shoes the same. Alternate 2 min easy with 2 min of quiet steps. Compare perceived effort and repeat another day.|次回は速度・傾斜・靴をそろえ、楽に2分、静かな足音で2分を交互に。きつさを比べ、別の日も確認します。|속도, 경사, 신발을 유지하고 편하게 2분, 발소리를 줄여 2분씩 번갈아 달리세요. 체감 강도를 비교하고 다른 날 반복하세요.|Con la misma velocidad, pendiente y calzado, alterna 2 min suaves y 2 min con pisadas silenciosas. Compara el esfuerzo y repite otro día.|À vitesse, pente et chaussures identiques, alternez 2 min faciles et 2 min à pas silencieux. Comparez l’effort ressenti puis répétez un autre jour.|同速、同坡度、同一雙鞋。自然輕鬆跑 2 分鐘，再輕聲落腳 2 分鐘。比較體感，另一天複測。|同速、同坡度、同一双鞋。自然轻松跑 2 分钟，再试 2 分钟脚步轻一点。比较体感，另一天复测。
 econNote|Samples can be nonconsecutive. Pod power and foot motion cannot establish oxygen cost. Foot height differs from body oscillation.|周期は連続とは限りません。パワーや足の動きでは酸素消費量を判定できません。足の高さと体の上下動は別です。|표본은 연속적이지 않을 수 있습니다. 파워와 발 움직임만으로 산소 소비량을 알 수 없습니다. 발 높이와 몸의 진동은 다릅니다.|Las muestras pueden ser discontinuas. La potencia y el pie no miden el coste de oxígeno. La altura del pie difiere de la oscilación corporal.|Les cycles peuvent être discontinus. La puissance et le pied ne mesurent pas le coût en oxygène. La hauteur du pied diffère de l’oscillation du corps.|樣本可能不連續。腳豆功率與足跡無法判斷耗氧量。腳部抬升與身體垂直振幅是兩個指標。|样本可能不连续。脚豆功率与足迹无法判定耗氧量。脚部抬升和身体垂直振幅是两个指标。
+contactTab|Contact & fatigue|接地と疲労|접지와 피로|Contacto y fatiga|Appui et fatigue|接地與疲勞|接地与疲劳
+shoeTab|Shoe model|シューズモデル|신발 모델|Modelo de zapatilla|Modèle de chaussure|鞋款模型|鞋款模型
+ankleTab|Lab ankle replay|実験室の足関節|실험실 발목 재생|Tobillo en laboratorio|Cheville en laboratoire|實驗室踝關節回放|实验室踝关节回放
+lateral100|Lateral pod motion · first 100 ms|接地後100 msのポッドの横移動|접지 후 100 ms 풋팟 측면 이동|Desplazamiento lateral del pod · 100 ms|Déplacement latéral du capteur · 100 ms|估計接地後 100 ms 的腳豆側移|估计接地后 100 ms 的脚豆侧移
+cOrigin|Y relative to estimated contact|推定接地時を基準としたY|추정 접지 기준 Y|Y desde el contacto estimado|Y depuis le contact estimé|以估計接地時為 Y 軸零點|以估计接地时为 Y 轴零点
+fatigue|Fatigue onset|疲れを感じた時点|피로를 느낀 시점|Inicio de fatiga|Début de fatigue|開始感到疲勞的時間|开始感到疲劳的时间
+autoSplit|Unknown · split samples in half|不明 · 標本を二等分|모름 · 표본 이등분|Sin marcar · dividir muestras en dos|Inconnu · deux moitiés de l’échantillon|未標記 · 樣本等分|未标记 · 样本等分
+chronology|Time order only|時系列のみ|시간순만 표시|Solo orden temporal|Ordre temporel|僅依時間順序|仅按时间顺序
+marked|Self-reported|自己申告|본인 표시|Indicado por ti|Déclaré|主觀標記|主观标记
+fresh|Before|申告前|표시 전|Antes|Avant|標記前|标记前
+tired|After|申告後|표시 후|Después|Après|標記後|标记后
+span100|Lateral range|横移動幅|측면 범위|Rango lateral|Amplitude latérale|側移範圍|侧移范围
+spread|100 ms IQR|100 ms 四分位範囲|100 ms 사분위 범위|RIC a 100 ms|Écart interquartile à 100 ms|100 ms 四分位距|100 ms 四分位距
+lag|Estimated delay from forward peak|最前点からの推定時間|최전방 지점 이후 추정 지연|Retardo desde el máximo anterior|Délai après le pic avant|最前點後的估計延遲|最前点后的估计延迟
+sparse|Need ≥5 cycles per group to compare.|比較には各群5周期以上が必要です。|각 그룹에 5주기 이상 필요합니다.|Se requieren ≥5 ciclos por grupo.|Il faut au moins 5 cycles par groupe.|各組至少需 5 個週期才能比較。|每组至少需要 5 个周期才能比较。
+speedGap|Median speeds differ by more than 0.05 m/s. No matched comparison.|速度中央値の差が0.05 m/s超。比較を保留します。|속도 중앙값 차이가 0.05 m/s를 넘어 비교를 보류합니다.|Las medianas difieren en más de 0,05 m/s. No se comparan.|Écart des vitesses médianes supérieur à 0,05 m/s. Comparaison écartée.|速度中位數差超過 0.05 m/s，暫不比較。|速度中位数差超过 0.05 m/s，暂不比较。
+unstableSign|Changing the assumed contact time reverses the trend. Direction uncertain.|接地時刻の仮定で増減が逆転します。|접지 시점 가정에 따라 증감이 뒤바뀝니다.|La tendencia se invierte al cambiar el instante de contacto supuesto.|La tendance s’inverse selon l’instant de contact supposé.|更改接地時刻假設後，增減方向反轉，無法判定趨勢。|更改接地时刻假设后，增减方向反转，无法判定趋势。
+observed|A difference between samples alone cannot establish fatigue.|標本の差だけでは疲労を判断できません。|표본 차이만으로 피로를 판단할 수 없습니다.|La diferencia por sí sola no demuestra fatiga.|Cet écart seul ne prouve pas la fatigue.|樣本差異本身無法證明疲勞。|样本差异本身无法证明疲劳。
+limits|One pod tracks the shoe. Neither ankle stability nor inward or outward roll can be determined.|ポッド1台では靴の動きのみ。足関節の安定性や内外反は判定できません。|풋팟 하나로는 신발 움직임만 보며 발목 안정성이나 내외번을 판단할 수 없습니다.|Un pod sigue la zapatilla. No permite evaluar la estabilidad ni la inversión o eversión del tobillo.|Un capteur suit la chaussure. Il ne permet pas de juger la stabilité ni l’inversion ou l’éversion de la cheville.|單顆感測器僅反映鞋面運動，無法判定腳踝穩定性或內外翻。|单颗脚豆仅反映鞋面运动，无法判断脚踝稳定性或内外翻。
+methodContact|How to read the chart|グラフの見方|그래프 읽기|Cómo leer el gráfico|Lire le graphique|圖表說明|图表说明
+cMethod|Thin lines show sampled cycles, bold lines their pointwise medians. Range is the median of each cycle’s maximum minus minimum. IQR shows endpoint variation. GCT CV shows relative variation in contact time.|細線は各周期、太線は各時点の中央値。幅は各周期の最大値と最小値の差の中央値。IQRは終点のばらつき、GCT CVは接地時間の変動係数。|가는 선은 각 주기, 굵은 선은 시점별 중앙값입니다. 범위는 주기별 최댓값과 최솟값 차이의 중앙값입니다. IQR은 끝점 산포, GCT CV는 접지 시간 변동계수입니다.|Líneas finas por ciclo y gruesas para las medianas. Rango mediano por ciclo, RIC de posiciones finales y coeficiente de variación del tiempo de contacto.|Traits fins par cycle et épais pour les médianes. Amplitude médiane par cycle, écart interquartile des positions finales et coefficient de variation du temps de contact.|細線為各週期，粗線為逐時點中位數。側移範圍取每週期最大與最小值之差的中位數。四分位距表示終點分散程度，GCT CV 是接地時間變異係數。|细线为各周期，粗线为逐时点中位数。侧移范围取每周期最大与最小值之差的中位数。四分位距表示终点分散程度，GCT CV 是接地时间变异系数。
+cMethod2|Linear interpolation at 5 ms intervals adds no resolution. Contact timing, scale and axis sign are uncalibrated. Δ is later minus earlier.|5 msごとの線形補間で分解能は上がりません。接地時刻、縮尺、軸の向きは未校正。Δは後半から前半を引いた値。|5 ms 선형 보간은 해상도를 높이지 않습니다. 접지 시각, 축척, 방향은 미보정입니다. Δ는 후반에서 전반을 뺀 값입니다.|La interpolación cada 5 ms no aumenta la resolución. Contacto, escala y signo sin calibrar. Δ es final menos inicio.|L’interpolation à 5 ms n’ajoute pas de résolution. Contact, échelle et signe sans étalonnage. Δ correspond à la fin moins le début.|每 5 ms 線性插值不會提高原始解析度。接地時刻、比例和軸向未校準。Δ 為後段減前段。|每 5 ms 线性插值不会提高原始分辨率。接地时刻、比例和轴向未校准。Δ 为后段减前段。
+segments|Distance splits|距離別区間|거리별 구간|Tramos por distancia|Par distance|距離分段|距离分段
+segNote|Left columns use all running cycles. Pace is from median sampled speed. Last four columns use the selected speed band, with metrics from 5 cycles. Speeds can differ across splits.|左は全走行周期。ペースは標本速度の中央値から換算。右4列は指定速度帯で5周期以上から指標を表示。区間で速度は異なります。|왼쪽은 전체 달리기 주기와 중앙 속도 환산 페이스입니다. 오른쪽 네 열은 선택한 속도 구간이며 5주기부터 지표를 표시합니다. 구간별 속도는 다를 수 있습니다.|Izquierda, todos los ciclos y ritmo según velocidad mediana. Cuatro últimas columnas, banda elegida con métricas desde 5 ciclos. La velocidad puede variar.|À gauche, tous les cycles et allure selon la vitesse médiane. Quatre dernières colonnes pour la vitesse choisie dès 5 cycles. La vitesse peut varier.|左側含全部跑步樣本，配速由樣本速度中位數換算。右四欄僅看所選速度帶，滿 5 個週期才顯示指標。各段速度可能不同。|左侧含全部跑步样本，配速由样本速度中位数换算。右四列仅看所选速度带，满 5 个周期才显示指标。各段速度可能不同。
+segMissing|Match a CSV with cumulative distance in metres.|累積距離（m）付きCSVを照合してください。|누적 거리(m)가 있는 CSV를 연결하세요.|Vincula un CSV con distancia acumulada en metros.|Associez un CSV avec distance cumulée en mètres.|請配對含累計距離（m）的 CSV。|请匹配含累计距离（m）的 CSV。
+unset|Unspecified|未指定|미지정|Sin indicar|Non précisé|未指定|未指定
+manualShoe|Custom shoe|任意の靴|직접 입력|Personalizada|Personnalisée|自訂鞋款|自定义鞋款
+shoeModel|Shoe|シューズ|신발|Zapatilla|Chaussure|鞋款|鞋款
+podFoot|Pod side|装着側|장착 발|Pie del pod|Pied équipé|佩戴側|佩戴侧
+left|Left foot|左足|왼발|Pie izquierdo|Pied gauche|左腳|左脚
+right|Right foot|右足|오른발|Pie derecho|Pied droit|右腳|右脚
+length|Measured outsole length|実測靴底長|실측 밑창 길이|Largo medido de la suela|Longueur mesurée de la semelle|實測鞋底長度|实测鞋底长度
+mount|Pod position from heel|かかとからの位置|뒤꿈치 기준 위치|Posición desde el talón|Position depuis le talon|腳豆距後跟|脚豆距后跟
+dropLabel|Drop|ドロップ|드롭|Desnivel|Drop|落差|落差
+shoeNote|Illustration only. Blank length uses 280 mm. Shape, width and pod placement are estimates. Shoe settings never change motion data.|模式図です。長さ未入力時は280 mm。形状、幅、装着位置は推定で、軌跡には影響しません。|예시 모델입니다. 길이를 비우면 280 mm를 사용합니다. 형태, 폭, 장착 위치는 추정값이며 궤적은 바뀌지 않습니다.|Esquema con longitud de 280 mm si se deja vacía. Forma, ancho y posición del pod estimados. No cambia la trayectoria.|Schéma de 280 mm si la longueur est vide. Forme, largeur et position du capteur estimées. La trajectoire reste intacte.|示意模型。未填實測長度時以 280 mm 繪製，鞋型、寬度和腳豆位置為估計值。設定不影響軌跡。|示意模型。未填实测长度时按 280 mm 绘制，鞋型、宽度和脚豆位置为估计值。设置不影响轨迹。
+localShoe|The Mac app remembers this setup per run. Saved reports include it. The coach receives no shoe details.|Macでは走行ごとに設定を保存。レポートには含まれ、コーチには送信されません。|Mac 앱은 달리기별로 저장합니다. 보고서에는 포함되며 코치에게는 전송되지 않습니다.|La app guarda los ajustes por carrera y los incluye en el informe. El entrenador no recibe datos del calzado.|Réglages mémorisés par course sur Mac et inclus dans le rapport. Aucune donnée de chaussure transmise au coach.|Mac 應用程式按活動儲存設定，匯出報告包含設定，教練不會收到鞋款資料。|Mac 应用按活动保存设置，导出报告包含设置，教练不会收到鞋款信息。
+ankle|Ankle|足関節|발목|Tobillo|Cheville|踝關節|踝关节
+stance|Stance|接地期|지지기|Apoyo|Appui|支撐期|支撑期
+ic|Touchdown|接地|착지|Contacto|Contact|初觸地|初触地
+toeOff|Toe-off|離地|이지|Despegue|Décollage|離地|离地
+brake|Braking|制動|제동|Frenado|Freinage|制動|制动
+push|Propulsion|推進|추진|Propulsión|Propulsion|推進|推进
+peakVertical|Peak vertical force|鉛直力ピーク|수직력 최대|Fuerza vertical máxima|Pic de force verticale|垂直力峰值|垂直力峰值
+lowAnkle|Lowest ankle|足関節最低点|발목 최저점|Tobillo más bajo|Point bas de la cheville|踝最低點|踝最低点
+ankleXYZ|Ankle displacement|足関節変位|발목 변위|Desplazamiento del tobillo|Déplacement de la cheville|踝關節位移|踝关节位移
+force|Ground reaction force|床反力|지면 반력|Fuerza de reacción del suelo|Réaction du sol|地面反作用力|地面反作用力
+labNote|Public treadmill data from other runners. Right ankle markers and force plate. Shoe outline is illustrative.|別の走者の公開トレッドミルデータ。右足関節マーカーと床反力計。靴は模式図です。|다른 러너의 공개 트레드밀 자료입니다. 오른쪽 발목 마커와 힘판 데이터이며 신발은 예시입니다.|Datos públicos de otros corredores en cinta. Marcadores del tobillo derecho y plataforma de fuerzas. Zapatilla ilustrativa.|Données publiques d’autres coureurs sur tapis. Marqueurs de cheville droite et plateforme de force. Chaussure schématique.|其他跑者的公開跑步機資料，含右踝標記點與測力板訊號。鞋子為示意圖。|其他跑者的公开跑步机数据，含右踝标记点与测力板信号。鞋子为示意图。
+axisX|Fore–aft|前後|전후|Anteroposterior|Avant-arrière|前後|前后
+axisY|Lateral|左右|좌우|Lateral|Latéral|側向|侧向
+axisZ|Vertical|上下|수직|Vertical|Vertical|垂直|垂直

@@ -1,0 +1,233 @@
+#studyTabs {
+  gap: 4px;
+  margin: 16px 0 12px;
+  border-bottom: 1px solid #d5e1d5;
+  padding-bottom: 8px;
+}
+#studyTabs button {
+  background: none;
+  border: 0;
+  color: #406558;
+}
+#studyTabs button:hover,
+#labEvents .sel {
+  background: #dcf2ce;
+}
+#studyTabs .active {
+  background: #154f42;
+  color: white;
+}
+.study {
+  margin: 14px 0;
+}
+.study .eyebrow {
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  color: #2a7563;
+}
+.study svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 8px 0;
+}
+.study .row + .row,
+.study .sub,
+.study details {
+  margin: 10px 0;
+}
+.study details p {
+  max-width: 75ch;
+  margin: 8px 0;
+}
+.study summary {
+  cursor: pointer;
+  color: #166151;
+}
+.study select {
+  max-width: 100%;
+}
+.kpis {
+  background: #eff5eb;
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding: 14px 20px;
+  margin: 14px 0 20px;
+}
+.kpis strong {
+  display: block;
+  font-size: 23px;
+  letter-spacing: -0.5px;
+}
+.cGrid,
+.shoeGrid,
+.fieldRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 24px;
+}
+.shoeGrid {
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  margin: 18px 0;
+}
+#cSplit {
+  margin-top: 6px;
+  padding: 6px 10px;
+  width: 100%;
+}
+#cTable td,
+#cTable th {
+  padding: 6px 8px;
+}
+.study input[type="range"] {
+  padding: 0;
+  accent-color: #1b715c;
+  vertical-align: middle;
+}
+#cCursor {
+  width: 88%;
+  margin: 0 4% 10px 8%;
+}
+#labTime {
+  flex: 1;
+}
+#cLag {
+  width: 160px;
+}
+#cLegend {
+  gap: 18px;
+}
+#cPoint {
+  font-size: 15px;
+}
+#verdict.caution {
+  background: #fff0dd;
+  color: #7a451a;
+}
+.seg {
+  padding-top: 12px;
+}
+#segments {
+  margin-top: 8px;
+}
+#segments td:nth-child(6),
+#segments th:nth-child(6) {
+  border-left: 2px solid #d9e7de;
+}
+#segments tr:hover {
+  background: #f5f9ef;
+}
+#segments td:nth-child(7) {
+  color: #11634e;
+  font-weight: 700;
+}
+#segNote {
+  margin-bottom: 20px;
+}
+.shoeScene {
+  background: radial-gradient(ellipse at 60% 40%, #285c4f, #103a33);
+  padding: 16px 18px;
+  border-radius: 16px;
+  color: #f4ffe6;
+  overflow-wrap: anywhere;
+}
+.shoeScene small {
+  color: #c6e6da;
+}
+.shoeScene button,
+.shoeScene button:hover {
+  color: #133c31;
+  padding: 6px 12px;
+}
+#shoeCanvas {
+  width: 100%;
+  height: clamp(245px, 32vw, 420px);
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+#shoeCanvas:active {
+  cursor: grabbing;
+}
+.fields label {
+  display: block;
+  font-size: 13px;
+  font-weight: 580;
+}
+.fields input,
+.fields select {
+  display: block;
+  margin: 4px 0 12px;
+  width: 100%;
+  font-size: 15px;
+  font-weight: 450;
+}
+.fields input:invalid {
+  border-color: #b34d15;
+}
+.fieldRow {
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#labTime {
+  min-width: 65px;
+}
+.labGrid {
+  margin: 18px 0;
+}
+#labEvents button {
+  padding: 6px 11px;
+  font-size: 13px;
+}
+#notes {
+  margin-top: 14px;
+}
+@media (max-width: 930px) {
+  .cGrid,
+  .shoeGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #shoeCanvas {
+    height: 45vw;
+  }
+  .study .kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 540px) {
+  #studyTabs button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  .study.card {
+    padding: 14px;
+  }
+  .study .kpis strong {
+    font-size: 19px;
+  }
+  .shoeScene {
+    padding: 12px;
+  }
+  #shoeCanvas {
+    height: 240px;
+  }
+  .study .row {
+    max-width: 100%;
+  }
+  .study #cLag {
+    width: 110px;
+  }
+}
+#segments td,
+#segments th {
+  padding: 8px 9px;
+}
+#segments td:nth-child(7) {
+  font-weight: 400;
+}
+#segments td:nth-child(8) {
+  color: #11634e;
+  font-weight: 700;
+}

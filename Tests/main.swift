@@ -52,3 +52,18 @@ try fm.setAttributes([.posixPermissions: 0o700], ofItemAtPath: fixture.path)
 precondition(Coach.runCLI(fixture.path, "test input") == "Mock response")
 precondition(Coach.runCLI("/usr/bin/false", "test input") == nil)
 print("Identity, privacy filter, API payload, API parsing and mock CLI passed.")
+let contactGroup: [String: Any] = [
+  "n": 6, "speed_m_s": 3.0, "range_mm": 22.2, "end_iqr_mm": 3.2, "shoe": "private",
+]
+var contact: [String: Any] = [
+  "start_offset_ms": 20, "manual_split": 0, "earlier": contactGroup, "later": contactGroup,
+  "delta_at_0_20_40_ms": [-1.0, 0.0, 1.0], "timestamp": "private",
+]
+var extended = example
+extended["contact100"] = contact
+let filtered = Snapshot.sanitized(extended)!
+precondition(filtered.contains("contact100") && !filtered.contains("private"))
+contact["delta_at_0_20_40_ms"] = [1.0]
+extended["contact100"] = contact
+precondition(Snapshot.sanitized(extended) == nil)
+print("Contact summary validation passed.")

@@ -1,0 +1,176 @@
+<nav id="studyTabs" class="row">
+  <button data-t="title"></button><button data-t="contactTab"></button
+  ><button data-t="shoeTab"></button><button data-t="ankleTab"></button>
+</nav>
+<section id="contactPage" class="card study" hidden>
+  <div class="row split">
+    <div>
+      <small class="eyebrow" data-t="contactTab"></small>
+      <h3 data-t="lateral100"></h3>
+    </div>
+    <div class="row">
+      <select id="cSpeed" aria-label="m/s"></select
+      ><button id="saveContact">CSV ↓</button>
+    </div>
+  </div>
+  <div class="row split"><small id="whoShoe"></small><small id="contactOrigin"></small></div>
+  <p id="noRun" class="tip" data-t="insufficient" hidden></p>
+  <div id="contactBody">
+    <div class="kpis" id="contactKpi"></div>
+    <div class="cGrid">
+      <div>
+        <div id="cLegend" class="row"></div>
+        <svg viewBox="0 0 566 248" id="cPlot" aria-label="0–100 ms"></svg>
+        <input type="range" min="0" max="20" value="20" id="cCursor" aria-label="0–100 ms" />
+        <div class="row split"><b id="cPoint"></b><small data-t="cOrigin"></small></div>
+      </div>
+      <div>
+        <div class="row split"><b data-t="fatigue"></b><small id="cGroup"></small></div>
+        <label><select id="cSplit"></select></label>
+        <div class="metricTable" id="cTable"></div>
+        <small id="cWhen"></small>
+      </div>
+    </div>
+    <p class="tip" id="verdict" role="status"></p>
+    <div class="row split seg">
+      <h3 data-t="segments"></h3>
+      <div class="row">
+        <select id="segmentSize" aria-label="km">
+          <option value="250">250 m</option>
+          <option value="500">500 m</option>
+          <option value="1000" selected>1 km</option>
+          <option value="2000">2 km</option>
+          <option value="5000">5 km</option></select
+        ><button id="saveSegments">CSV ↓</button>
+      </div>
+    </div>
+    <div class="metricTable" id="segments"></div>
+    <p class="sub" id="segNote"></p>
+    <div class="row split">
+      <label
+        ><span data-t="lag"></span>
+        <input type="range" min="0" max="40" step="5" value="20" id="cLag" />
+        <b id="lagValue"></b></label
+      ><button id="resetLag">↺ 20 ms</button>
+    </div>
+    <p id="sensitivity" class="sub"></p>
+    <small data-t="limits"></small>
+    <details>
+      <summary data-t="methodContact"></summary>
+      <p data-t="cMethod"></p>
+      <p data-t="cMethod2"></p>
+      <small>Fukuchi et al. · doi:10.6084/m9.figshare.4543435.v5 · CC BY 4.0 · PMID 38615567</small>
+    </details>
+  </div>
+</section>
+<section id="shoePage" class="card study" hidden>
+  <div class="row split">
+    <h3 data-t="shoeTab"></h3>
+    <select id="shoeType" aria-label="ASICS">
+      <option value="unknown" data-t="unset"></option>
+      <option value="m">ASICS MAGIC SPEED 3 · M</option>
+      <option value="w">ASICS MAGIC SPEED 3 · W</option>
+      <option value="custom" data-t="manualShoe"></option>
+    </select>
+  </div>
+  <div id="shoeActive" hidden>
+    <div class="shoeGrid">
+      <div class="shoeScene">
+        <div class="row split"><strong id="shoeCaption"></strong><small data-t="drag"></small></div>
+        <canvas id="shoeCanvas" aria-label="3D" tabindex="0"></canvas>
+        <div class="row split">
+          <span id="drop"></span>
+          <div class="row">
+            <button id="shoe3d">3D</button><button data-t="side" id="shoeSide"></button
+            ><button id="shoeTop" data-t="top"></button>
+          </div>
+        </div>
+      </div>
+      <div class="fields">
+        <label><span data-t="shoeModel"></span><input id="shoeName" maxlength="80" /></label>
+        <div class="fieldRow">
+          <label>EU<input id="shoeSize" type="number" min="25" max="55" step=".5" /></label
+          ><label
+            ><span data-t="podFoot"></span
+            ><select id="shoeFoot">
+              <option value="?" data-t="unset"></option>
+              <option value="L" data-t="left"></option>
+              <option value="R" data-t="right"></option></select
+          ></label>
+        </div>
+        <div class="fieldRow">
+          <label
+            ><span data-t="heel"></span> · mm<input
+              id="shoeHeel"
+              type="number"
+              min="1"
+              max="80"
+              step=".5" /></label
+          ><label
+            ><span data-t="forefoot"></span> · mm<input
+              id="shoeFront"
+              type="number"
+              min="1"
+              max="80"
+              step=".5"
+          /></label>
+        </div>
+        <label
+          ><span data-t="length"></span> · mm<input
+            id="shoeLen"
+            type="number"
+            min="150"
+            max="400"
+            placeholder="—"
+        /></label>
+        <label
+          ><span data-t="mount"></span> · <b id="mountValue"></b
+          ><input type="range" id="shoeMount" min="32" max="78" value="54"
+        /></label>
+      </div>
+    </div>
+    <p data-t="shoeNote" class="tip"></p>
+    <small>ASICS Technical Brochure BH23 · p. 21 · M 36/29 mm · W 35/28 mm</small>
+  </div>
+  <p class="sub" data-t="localShoe"></p>
+</section>
+<section id="labPage" class="card study" hidden>
+  <div class="row split">
+    <h3 data-t="ankleTab"></h3>
+    <div class="row">
+      <select id="labAth" aria-label="RBDS">
+        <option>RBDS004</option>
+        <option>RBDS006</option>
+        <option>RBDS010</option></select
+      ><select id="labSpeed" aria-label="m/s">
+        <option value="2.5">2.50 m/s</option>
+        <option value="3.5" selected>3.50 m/s</option>
+        <option value="4.5">4.50 m/s</option>
+      </select>
+    </div>
+  </div>
+  <p class="sub" data-t="labNote"></p>
+  <div class="cGrid labGrid">
+    <div class="shoeScene">
+      <div class="row split"><b id="labState"></b><b id="labClock"></b></div>
+      <svg id="labMotion" viewBox="0 0 500 359"></svg><small id="labLegend"></small>
+    </div>
+    <div>
+      <b data-t="ankleXYZ"></b> · cm<svg id="labAnkle" viewBox="0 0 410 147"></svg
+      ><small id="labLive"></small>
+      <p><b data-t="force"></b> · N</p>
+      <svg id="labForce" viewBox="0 0 410 147"></svg><small id="labRead"></small>
+    </div>
+  </div>
+  <div class="row split">
+    <button id="labPlay" class="primary"></button
+    ><input id="labTime" type="range" aria-label="ms" min="0" max="1000" value="300" /><b
+      id="labFraction"
+    ></b>
+  </div>
+  <div class="row" id="labEvents"></div>
+  <p class="tip" id="labInfo"></p>
+  <small
+    >Fukuchi et al. · doi:10.6084/m9.figshare.4543435.v5 · CC BY 4.0 · 150 Hz / 300 Hz · 20 N</small
+  >
+</section>
